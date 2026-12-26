@@ -1,0 +1,17 @@
+# Menstrual Dignity and School Participation Lab
+
+A proposed pilot from **WUM Advisory Services (SMC-Pvt.) Ltd.** for delivery with local partners in Pakistan.
+
+Test whether discreet access to school-approved menstrual supplies and a named support contact reduce practical participation barriers reported by students.
+
+Two girls’ secondary schools, school safeguarding focal points and a qualified health education partner over six weeks.
+
+Partner participation, resources and start dates are to be confirmed.
+
+## Start here
+
+1. Review the [pilot plan](PILOT_PLAN.md) and confirm the launch conditions.
+2. Rehearse one fictional case with the [field guide](FIELD_GUIDE.md).
+3. Adopt the [working templates](TEMPLATES.md) and keep a private copy of the [blank tracker](field-tracker.csv). The [fictional tracker](example-tracker.csv) is for practice.
+4. Use the [measurement and closeout guide](MEASUREMENT.md) for the partner review.
+5. Record the partner-verified materials in [references and local checks](REFERENCES.md).
